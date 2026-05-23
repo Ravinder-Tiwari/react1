@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+  /* height: 100vh; */
+  width: 100%;
+  background-color: black;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.card-form{
+  height: 287px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  width: fit-content;
+  height: fit-content;
+  overflow: hidden;
+}
+.formContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.465);
+}
+.formContainer input{
+  color: white;
+  width: 200px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: transparent;
+  border: 1px solid gray;
+  outline: none;
+}
+.formContainer button{
+  border: none;
+  width: 100px;
+  padding: 7px 15px;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+}
+
+.cardContainer{
+  padding: 30px;
+  height: 287px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+
+.card{
+  height: 150px;
+  width: 200px;
+  /* background-color: red; */
+  /* border: 1px solid white; */
+  background-color: rgba(255, 255, 255, 0.164);
+  box-shadow: inset 0px 0px 5px rgb(255, 255, 255),0px 0px 5px white;
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 10px;
+}

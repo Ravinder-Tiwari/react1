@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+} 
+body{
+  background: #000;
+}
+
+.light{
+  background-color: white;
+  color: black;
+}
+.dark{
+  background-color: rgb(0, 0, 0);
+  color: rgb(244, 244, 244);
+}
